@@ -1,8 +1,0 @@
-{
-  "required": true,
-  "package": "net.zombiegolem.mixin",
-  "compatibilityLevel": "JAVA_21",
-  "mixins": ["ZombieEntityMixin", "MobEntityMixin"],
-  "client": ["IronGolemModelMixin"],
-  "injectors": { "defaultRequire": 1 }
-}
